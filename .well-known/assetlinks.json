@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mohamed.hasl.prayer",
+    "sha256_cert_fingerprints": ["B7:3D:FC:25:D9:C4:EE:E1:F5:45:18:94:F9:8E:B1:27:DF:18:62:4E:57:29:A8:80:52:E2:EF:4F:61:BA:7D:DF"]
+  }
+}]
